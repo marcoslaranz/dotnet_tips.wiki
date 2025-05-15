@@ -6,6 +6,9 @@ Follow these steps to implement authentication and authorisation using JWT with 
 
 [Organising your code](https://github.com/marcoslaranz/dotnet_tips/blob/main/organise_your_code.md)
 
+[Adding Swagger in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/adding_swagger.md)
 
+[Adding Monitoring in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/adding_monitoring.md)
 
+[Adding grafana in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/load_grafana.md)
 
