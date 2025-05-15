@@ -16,6 +16,20 @@ Follow these steps to implement authentication and authorisation using JWT with 
 
 [Adding Jwt Authorization without Swagger in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/Adding_no_swagger_Authorization.md)
 
+
+
+
+
+
+![dotnet](https://img.shields.io/badge/.NET-blue)
+![docker](https://img.shields.io/badge/Docker-lightblue)
+![grafana](https://img.shields.io/badge/Grafana-orange)
+
+
+
+
 ### 📌 Tags
 .NET | ASP.NET | Docker | Monitoring | Grafana | Logging
 
+
+_Keywords: `.NET`, `Observability`, `Microservices`, `API Logging`_
