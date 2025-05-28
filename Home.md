@@ -16,7 +16,7 @@ Follow these steps to implement authentication and authorisation using JWT with 
 
 [Adding Jwt Authorization without Swagger in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/Adding_no_swagger_Authorization.md)
 
-
+[Working with EntityFramework](https://github.com/marcoslaranz/dotnet_tips/blob/main/entityFramewoek.md)
 
 
 
