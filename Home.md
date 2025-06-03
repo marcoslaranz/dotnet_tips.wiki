@@ -12,7 +12,7 @@ Follow these steps to implement authentication and authorisation using JWT with 
 
 [Adding grafana in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/load_grafana.md)
 
-[Adding Jwt Authorization in your WebApi project with Swagger WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/Adding_Authorization.md)
+[Adding Jwt Authorization in your WebApi project with Swagger](https://github.com/marcoslaranz/dotnet_tips/blob/main/Adding_Authorization.md)
 
 [Adding Jwt Authorization in your WebApi project without Swagger](https://github.com/marcoslaranz/dotnet_tips/blob/main/Adding_no_swagger_Authorization.md)
 
