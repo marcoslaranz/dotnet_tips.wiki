@@ -20,6 +20,8 @@ Follow these steps to implement authentication and authorisation using JWT with 
 [EntityFramework Example](https://github.com/marcoslaranz/dotnet_tips/blob/main/EntityFrameworkExample.md)
 
 
+[Creating extension in VScode](https://github.com/marcoslaranz/dotnet_tips/blob/main/vscode_creating_extension.md)
+
 
 
 ![dotnet](https://img.shields.io/badge/.NET-blue)
