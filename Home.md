@@ -4,7 +4,7 @@ This repository will store documents and guides that assist in implementing freq
 
 Follow these steps to implement authentication and authorisation using JWT with Azure Entra in your code. To avoid needing assistance each time, refer to this repository for detailed documentation.
 
-[Organising your code](https://github.com/marcoslaranz/dotnet_tips/blob/main/organise_your_code.md)
+[Organising your code](https://github.com/marcoslaranz/dotnet_tips/blob/main/Organising%20Your%20Code_%20Clean%20Architecture%2C%20CQRS%2C%20an.md)
 
 [Adding Swagger in your WebApi](https://github.com/marcoslaranz/dotnet_tips/blob/main/adding_swagger.md)
 
