@@ -24,6 +24,8 @@ Follow these steps to implement authentication and authorisation using JWT with 
 
 [Deploying Blazor in the GitHub pages](https://github.com/marcoslaranz/GitHubPagesDemo/wiki)
 
+[Use Identity in your Blazor App]()
+
 ---
 
 
