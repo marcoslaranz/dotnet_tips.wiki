@@ -17,7 +17,11 @@ Follow these steps to implement authentication and authorisation using JWT with 
 [Adding Jwt Authorization in your WebApi project without Swagger](https://github.com/marcoslaranz/dotnet_tips/blob/main/Adding_no_swagger_Authorization.md)
 
 [Working with EntityFramework](https://github.com/marcoslaranz/dotnet_tips/blob/main/entityFramewoek.md)
+
 [EntityFramework Example](https://github.com/marcoslaranz/dotnet_tips/blob/main/EntityFrameworkExample.md)
+
+[Entity Framework Example 1-TO-N Relationship ](https://github.com/marcoslaranz/OneToN_with_AutoMapper/blob/main/README.md)
+
 
 
 [Creating extension in VScode](https://github.com/marcoslaranz/dotnet_tips/blob/main/vscode_creating_extension.md)
