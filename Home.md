@@ -22,6 +22,7 @@ Follow these steps to implement authentication and authorisation using JWT with 
 
 [Entity Framework Example 1-TO-N Relationship ](https://github.com/marcoslaranz/OneToN_with_AutoMapper/blob/main/README.md)
 
+[Entity Framework Example N-TO-N Relationship ](https://github.com/marcoslaranz/N_To_N_With_AutoMapper/blob/main/README.md)
 
 
 [Creating extension in VScode](https://github.com/marcoslaranz/dotnet_tips/blob/main/vscode_creating_extension.md)
